@@ -1,0 +1,82 @@
+@font-face { font-family: Inter; src: url(inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --navy: #10213F; --gold: #C9A227; --soft: #F5F6F8; --alert: #B3261E; --line: #d9dde5; --quiet: #46536b; --radius: 10px; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--navy); font: 400 clamp(1.0625rem, 1rem + .2vw, 1.125rem)/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; font-weight: 750; margin: 1.6em 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.25rem); line-height: 1.1; margin-top: 0; }
+h2 { font-size: clamp(1.6rem, 1.4rem + .9vw, 2rem); }
+h3 { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.375rem); }
+a { color: inherit; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.site-header :focus-visible, .site-footer :focus-visible, .hero :focus-visible { outline-color: var(--gold); }
+.wrap { max-width: 1160px; margin-inline: auto; padding-inline: 20px; }
+.narrow { max-width: 740px; margin-inline: auto; padding: clamp(32px, 5vw, 64px) 20px clamp(48px, 7vw, 88px); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 1; background: #fff; padding: 10px 16px; }
+
+.site-header { background: var(--navy); color: #fff; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-block: 12px; }
+.logo img { display: block; }
+.site-header nav { display: flex; flex-wrap: wrap; column-gap: 24px; font-size: 1rem; font-weight: 600; }
+.site-header nav a, .site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 7px; }
+.site-footer { background: var(--navy); color: #fff; font-size: 1rem; padding-block: 28px; }
+.site-footer nav { display: flex; flex-wrap: wrap; column-gap: 24px; }
+.site-footer nav a:hover { text-decoration: underline; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 24px; border: 2px solid var(--gold); border-radius: 8px; background: var(--gold); color: var(--navy); font-weight: 700; text-decoration: none; }
+.button:hover { background: #d8b440; border-color: #d8b440; }
+.button.outline { background: transparent; color: #fff; border-color: #fff; }
+.button.outline:hover { background: rgb(255 255 255 / .12); }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+.hero { background: var(--navy); color: #fff; padding-block: clamp(36px, 7vw, 84px) clamp(48px, 9vw, 96px); }
+.hero h1 { max-width: 15em; }
+.hero p { max-width: 36em; font-size: clamp(1.15rem, 1.05rem + .5vw, 1.375rem); }
+.hero .button { font-size: 1.125rem; }
+.soft { background: var(--soft); }
+.teaser { padding-block: clamp(40px, 6vw, 72px); }
+.teaser .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.teaser h2, .latest h2, .bar h2 { margin-top: 0; }
+.latest { padding-block: clamp(40px, 6vw, 72px); }
+.bar { padding-block: 36px; }
+.bar .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+.bar h2 { font-size: 1.375rem; margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 14px 16px; text-align: start; }
+thead th { border-bottom: 4px solid var(--gold); }
+.source { font-size: 1rem; margin-top: 10px; }
+
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { border-top: 1px solid var(--line); padding-block: 20px; }
+.news h2, .news h3 { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.375rem); margin: 8px 0 6px; }
+.news a { text-decoration: none; }
+.news a:hover { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; }
+.news li > p:last-child { margin: 0; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: .9375rem; margin: 0 0 12px; }
+.tag { padding: 1px 10px; border: 1px solid var(--navy); border-radius: 4px; }
+.tag.changed { background: var(--alert); border-color: var(--alert); color: #fff; }
+.term { border-inline-start: 4px solid var(--gold); padding-inline-start: 18px; margin-block: 28px; }
+.term h3 { margin: 0 0 4px; }
+.term p { margin: 0; }
+
+/* Pension checker */
+.au-checker { background: #fff; color: var(--navy); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 4vw, 36px); }
+.au-checker fieldset { border: 0; padding: 0; margin: 0 0 26px; min-width: 0; }
+.au-checker legend, .au-checker .au-label { font-weight: 700; padding: 0; margin-block-end: 6px; display: block; }
+.au-checker .au-hint { margin: 0 0 10px; font-size: 1rem; color: #46536b; }
+.au-checker select, .au-checker input[type="number"] { font: inherit; color: inherit; background: #fff; min-height: 48px; padding: 8px 12px; border: 1px solid #6b7689; border-radius: 6px; max-width: 100%; box-sizing: border-box; }
+.au-checker input[type="number"] { width: 7.5em; }
+.au-checker .au-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.au-checker .au-choice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; min-height: 44px; box-sizing: border-box; cursor: pointer; }
+.au-checker .au-choice input { width: 22px; height: 22px; margin: 3px 0 0; flex: none; accent-color: var(--navy); }
+.au-checker ul { margin-block: 4px 10px; }
+.au-checker button { font: inherit; font-weight: 700; background: var(--gold); color: var(--navy); border: 0; border-radius: 8px; min-height: 48px; padding: 10px 26px; cursor: pointer; }
+.au-checker button:hover { background: #d8b440; }
+.au-checker .au-error { color: var(--alert); font-weight: 700; margin: 0 0 16px; }
+.au-checker [hidden] { display: none; }
+.au-result { border-block-start: 4px solid var(--gold); margin-block-start: 30px; padding-block-start: 22px; }
+.au-result h3 { margin-block: 0 8px; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.25; }
+.au-result .au-fine { font-size: 1rem; color: #46536b; }
+@media (max-width: 480px) { .site-header nav { column-gap: 15px; font-size: .9375rem; } }

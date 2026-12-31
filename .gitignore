@@ -1,2 +1,7 @@
 # HarnessKit session logs (generated locally)
 .harnesskit/session-logs/
+
+# Installed packages and built site
+node_modules/
+dist/
+.wrangler/
