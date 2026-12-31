@@ -1,0 +1,26 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"clamp(32px,5vw,64px)","bottom":"clamp(48px,7vw,88px)"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(48px,7vw,88px)"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">News</h1>
+<!-- /wp:heading -->
+<!-- wp:query {"queryId":2,"query":{"perPage":12,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","sticky":"","inherit":true},"className":"au-news"} -->
+<div class="wp-block-query au-news"><!-- wp:post-template -->
+<!-- wp:group {"className":"au-meta","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"12px"}}} -->
+<div class="wp-block-group au-meta"><!-- wp:post-date /--><!-- wp:post-terms {"term":"category","separator":" "} /--><!-- wp:post-terms {"term":"post_tag","separator":" "} /--></div>
+<!-- /wp:group -->
+<!-- wp:post-title {"level":2,"isLink":true,"fontSize":"large"} /-->
+<!-- wp:post-excerpt {"excerptLength":28} /-->
+<!-- /wp:post-template -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No news here yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+<!-- wp:query-pagination -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+<!-- wp:pattern {"slug":"aurevia/alerts-bar"} /-->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
