@@ -1,0 +1,28 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0"},"blockGap":"0"}},"layout":{"type":"default"}} -->
+<main class="wp-block-group" style="margin-top:0"><!-- wp:pattern {"slug":"aurevia/hero"} /-->
+<!-- wp:pattern {"slug":"aurevia/checker-teaser"} /-->
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"clamp(40px,6vw,72px)","bottom":"clamp(40px,6vw,72px)","left":"20px","right":"20px"}}},"layout":{"type":"constrained","contentSize":"1120px"}} -->
+<div class="wp-block-group" style="padding-top:clamp(40px,6vw,72px);padding-right:20px;padding-bottom:clamp(40px,6vw,72px);padding-left:20px"><!-- wp:heading -->
+<h2 class="wp-block-heading">Latest news</h2>
+<!-- /wp:heading -->
+<!-- wp:query {"queryId":1,"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","sticky":"","inherit":false},"className":"au-news"} -->
+<div class="wp-block-query au-news"><!-- wp:post-template -->
+<!-- wp:group {"className":"au-meta","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"12px"}}} -->
+<div class="wp-block-group au-meta"><!-- wp:post-date /--><!-- wp:post-terms {"term":"category","separator":" "} /--><!-- wp:post-terms {"term":"post_tag","separator":" "} /--></div>
+<!-- /wp:group -->
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"large"} /-->
+<!-- wp:post-excerpt {"excerptLength":28} /-->
+<!-- /wp:post-template -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Our first stories are on the way.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+</div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+<!-- wp:pattern {"slug":"aurevia/alerts-bar"} /-->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

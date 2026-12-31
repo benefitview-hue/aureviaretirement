@@ -33,10 +33,14 @@ Write the story here in Markdown.
 - `build.js`: turns `src/` into `dist/`, with sitemap, news feed and search data
 - `wrangler.jsonc`: Cloudflare settings
 
+## WordPress theme
+
+`theme/aurevia/` is a WordPress version of the same design, kept in case the site moves to WordPress. It is not part of the Cloudflare site. `build.sh` packages it as `dist/aurevia.zip`.
+
 ## Run it on your computer
 
 `npm install`, then `npm test` and `npm run preview`.
 
 ## When TRS rules change
 
-Update `trs-rules.js` and its tests together, change the "checked" date, and update the glossary and the table in `src/home.html`.
+Update `trs-rules.js` and its tests together, copy the file to `theme/aurevia/assets/`, change the "checked" date, and update the glossary and the table in `src/home.html`.
