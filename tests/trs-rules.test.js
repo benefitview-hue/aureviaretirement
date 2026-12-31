@@ -1,6 +1,6 @@
 const test = require( 'node:test' );
 const assert = require( 'node:assert/strict' );
-const { placeTier, statusAt, project } = require( '../theme/aurevia/assets/trs-rules.js' );
+const { placeTier, statusAt, project } = require( '../src/assets/trs-rules.js' );
 
 test( 'tier placement follows every branch of the TRS map', () => {
 	const cases = [

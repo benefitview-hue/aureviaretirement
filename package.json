@@ -1,0 +1,13 @@
+{
+  "name": "aurevia-retirement",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js",
+    "preview": "wrangler dev"
+  },
+  "dependencies": { "marked": "^18.0.0" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "engines": { "node": ">=20" }
+}

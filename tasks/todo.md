@@ -1,13 +1,12 @@
-# Aurevia WordPress build
+# Aurevia static site
 
-- [x] Theme with the brand colors, type and reusable components
-- [x] Tier-aware TRS pension checker, with tests
-- [x] Home page, glossary, What changed tracker and first article (draft)
-- [x] Privacy and disclaimer drafts
-- [x] Tested on a local WordPress install
-- [ ] Sign in to Hostinger, install WordPress and upload the theme
-- [ ] Review the article, then publish it
+- [x] Static build with the brand design, checker, glossary, news and What changed
+- [x] Checker rules tested
+- [x] Tested in Cloudflare's local runtime
+- [ ] Check the Cloudflare preview, then merge to publish
+- [ ] Connect aureviaretirement.com, keeping the email records
+- [ ] Review the WEP/GPO article, then publish it
 - [ ] Legal review of the privacy policy and disclaimer
 - [ ] Choose an email provider and add its signup form to Alerts
 - [ ] Fill in About, Contact and Book
-- [ ] Rank Math PRO, sitemap and Search Console
+- [ ] Submit the sitemap in Search Console

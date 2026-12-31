@@ -1,0 +1,12 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Must match the Worker this repository is connected to in Cloudflare.
+	"name": "daily-state-update",
+	"compatibility_date": "2026-12-01",
+	"build": { "command": "npm run build" },
+	"assets": {
+		"directory": "./dist",
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "404-page"
+	}
+}
