@@ -1,0 +1,66 @@
+/*
+Theme Name: Aurevia
+Description: Lightweight block theme for Aurevia Retirement, with a Texas TRS pension checker.
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: aurevia
+*/
+
+:root { --au-radius: 10px; --au-line: #d9dde5; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:focus-visible { outline: 3px solid var(--wp--preset--color--navy); outline-offset: 2px; }
+.has-navy-background-color :focus-visible { outline-color: var(--wp--preset--color--gold); }
+body { -webkit-text-size-adjust: 100%; }
+main, .wp-site-blocks > footer { margin-block-start: 0; }
+.wp-site-blocks > .if-page-alerts { margin-block-start: 0; }
+.wp-block-button__link { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+
+/* Header and footer */
+.au-header a { text-decoration: none; }
+.au-logo img { display: block; width: 190px; height: auto; }
+.au-header .wp-block-navigation-item__content { min-height: 44px; display: inline-flex; align-items: center; }
+.au-header .wp-block-navigation-item__content:hover { text-decoration: underline; text-decoration-color: var(--wp--preset--color--gold); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.au-footer a { color: #fff; }
+.au-footer nav a, .au-footer p.au-links a { display: inline-block; padding-block: 10px; margin-inline-end: 20px; }
+
+/* Cards */
+.au-card { background: #fff; border: 1px solid var(--au-line); border-radius: var(--au-radius); }
+.au-news li.wp-block-post { border-block-start: 1px solid var(--au-line); padding-block: 20px; }
+.au-news .wp-block-post-title a { text-decoration: none; }
+.au-news .wp-block-post-title a:hover { text-decoration: underline; text-decoration-color: var(--wp--preset--color--gold); text-decoration-thickness: 3px; }
+.au-news .wp-block-post-excerpt p { margin-block: 6px 0; }
+.au-meta { font-size: 0.875rem; }
+.au-meta .wp-block-post-terms a { display: inline-block; padding: 2px 10px; border: 1px solid var(--wp--preset--color--navy); border-radius: 4px; text-decoration: none; color: inherit; }
+.au-meta .wp-block-post-terms a[href*="rule-changed"] { background: var(--wp--preset--color--alert); border-color: var(--wp--preset--color--alert); color: #fff; }
+.au-term { border-inline-start: 4px solid var(--wp--preset--color--gold); padding-inline-start: 18px; }
+.au-term h3 { margin-block-end: 4px; }
+.au-term p { margin-block-start: 0; }
+.entry-content a, .wp-block-post-content a:not(.wp-block-button__link) { text-decoration-color: var(--wp--preset--color--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* Pension checker */
+.au-checker { background: #fff; color: var(--wp--preset--color--navy); border: 1px solid var(--au-line); border-radius: var(--au-radius); padding: clamp(20px, 4vw, 36px); }
+.au-checker fieldset { border: 0; padding: 0; margin: 0 0 26px; min-width: 0; }
+.au-checker legend, .au-checker .au-label { font-weight: 700; padding: 0; margin-block-end: 6px; display: block; }
+.au-checker .au-hint { margin: 0 0 10px; font-size: 1rem; color: #46536b; }
+.au-checker select, .au-checker input[type="number"] { font: inherit; color: inherit; background: #fff; min-height: 48px; padding: 8px 12px; border: 1px solid #6b7689; border-radius: 6px; max-width: 100%; box-sizing: border-box; }
+.au-checker input[type="number"] { width: 7.5em; }
+.au-checker .au-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.au-checker .au-choice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; min-height: 44px; box-sizing: border-box; cursor: pointer; }
+.au-checker .au-choice input { width: 22px; height: 22px; margin: 3px 0 0; flex: none; accent-color: var(--wp--preset--color--navy); }
+.au-checker ul { margin-block: 4px 10px; }
+.au-checker button { font: inherit; font-weight: 700; background: var(--wp--preset--color--gold); color: var(--wp--preset--color--navy); border: 0; border-radius: 8px; min-height: 48px; padding: 10px 26px; cursor: pointer; }
+.au-checker button:hover { background: #d8b440; }
+.au-checker .au-error { color: var(--wp--preset--color--alert); font-weight: 700; margin: 0 0 16px; }
+.au-checker [hidden] { display: none; }
+.au-result { border-block-start: 4px solid var(--wp--preset--color--gold); margin-block-start: 30px; padding-block-start: 22px; }
+.au-result h3 { margin-block: 0 8px; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.25; }
+.au-result .au-fine { font-size: 1rem; color: #46536b; }
+
+.au-tiers table { background: #fff; border-collapse: collapse; }
+.au-tiers.wp-block-table th, .au-tiers.wp-block-table td { border: 1px solid var(--au-line); padding: 14px 16px; text-align: start; }
+.au-tiers.wp-block-table thead { border-block-end: 4px solid var(--wp--preset--color--gold); }
+.au-tiers.wp-block-table figcaption { font-size: 1rem; color: inherit; margin-block-start: 10px; }

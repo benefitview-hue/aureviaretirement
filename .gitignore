@@ -1,2 +1,5 @@
 # HarnessKit session logs (generated locally)
 .harnesskit/session-logs/
+
+# Built theme package
+dist/
