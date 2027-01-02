@@ -4,7 +4,6 @@ date: 2026-12-31
 topics: Texas, Social Security
 rule_changed: true
 summary: Two rules that cut Social Security for many teachers no longer apply. If they kept you from applying, look again.
-draft: true
 ---
 
 <p>Two rules that cut Social Security for many teachers with a pension are gone. If they were the reason you never applied for benefits, it may be worth applying now.</p>
